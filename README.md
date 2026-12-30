@@ -1,62 +1,47 @@
 ## Falola Olufemi Adedeji
 
-Full-stack engineer, five years. Most of what I've shipped lives in domains where
-being wrong is expensive — escrow payments, school records, data purchases — so I
-care disproportionately about the parts nobody demos: explicit transaction states,
-honest error surfaces, and messages that tell a user where their money went.
+Full-stack software engineer with five years of experience shipping web and mobile
+products across fintech, edtech and SaaS. I build with React, Next.js, TypeScript,
+Go, Node.js, NestJS and PostgreSQL, and increasingly work on applied AI and LLM
+evaluation. I care about the parts that make software dependable: clear transaction
+states, recoverable failures and results that can be tested.
 
-Currently contracting with **RevStar Consulting**, and building the frontend for
-**[Finaive](https://finaive.com)**, an AI-assisted escrow platform.
+Currently at **[Finaive](https://finaive.com)**, I work across the full stack of an
+AI-assisted escrow platform: Next.js and React Native interfaces, PostgreSQL schema
+and migrations, Supabase edge functions and AI-related product features. My work on
+the shopping assistant includes TrustScore-ranked seller results, credit billing
+and transparent error handling.
 
-Based in Nigeria — **the same working hours as Berlin, Paris, and Amsterdam**, and a
-usable overlap with US Eastern.
+Previously, I rebuilt RevHero's web interface and helped improve page-load times
+by over 25%; the engagement continued through RevStar Consulting, where I expanded
+into backend and AI-related feature delivery.
 
-### Worth reading
+Based in Nigeria (UTC+1), with European working-hours availability and afternoon
+overlap with US Eastern teams.
 
-**[ledgerpay](https://github.com/falola13/ledgerpay)** · Go, PostgreSQL · [live demo](https://ledgerpay-gold.vercel.app)
-A payments API built around a double-entry ledger. Idempotent charge retries keyed
-on client tokens, a transactional outbox so no webhook is lost when the process dies
-mid-write, HMAC-SHA256 signed delivery with retry and dead-letter handling, and
-overdraft protection enforced by row-level locking. Five services under Docker
-Compose, CI on every push. Not production card rails — a study of the correctness
-patterns real payment systems depend on.
+### Selected projects
 
-**[apihub-backend](https://github.com/falola13/apihub-backend)** · NestJS, Prisma, PostgreSQL
-An API developer platform: hashed API keys, team management, usage analytics,
-plan switching, and webhook delivery with retry. Pricing and retry rules live in
-isolated policy classes so they can change without touching the delivery path.
+| Project | What it demonstrates |
+| --- | --- |
+| **[Amorae](https://github.com/falola13/amorae)** | Next.js, Go and PostgreSQL couples PWA with secure pairing, offline writes, Web Push and Groq-backed personalised suggestions and semantic feedback with structured output validation. |
+| **[LedgerPay](https://github.com/falola13/ledgerpay)** · [demo](https://ledgerpay-gold.vercel.app) | Double-entry payments API with idempotent retries, transactional outbox, HMAC-signed webhooks, row-level locking and a tested Next.js operations dashboard. |
+| **[Dispute Triage](https://github.com/falola13/dispute-triage)** | Python/Bedrock dispute classifier and evaluation harness: 90 labelled cases, six classes, per-class metrics, prompt comparisons and CI regression gates. |
+| **[Quorum](https://github.com/falola13/Quorum)** | Python/LangChain research assistant CLI with Gemini, search-provider fallbacks, source-ID validation, citation integrity checks and a critic stage. |
+| **[APIHub](https://github.com/falola13/apihub-backend)** | NestJS/Prisma API-platform MVP with hashed API keys, usage analytics, request throttling, simulated billing and signed webhook retries. |
+| **TaskPulse** · [frontend](https://github.com/falola13/TaskPulse-frontend) · [backend](https://github.com/falola13/TaskPulse-backend) | Next.js/NestJS productivity app with focus sessions, goals, tasks and streak analytics; PostgreSQL, OAuth and TOTP two-factor authentication. |
 
-**[TaskPulse-backend](https://github.com/falola13/TaskPulse-backend)** · NestJS, TypeORM, PostgreSQL
-A productivity backend where the auth is the interesting part — HTTP-only JWT
-cookies, Google and GitHub OAuth, and TOTP-based two-factor. Swagger docs at `/docs`.
+### Applied AI
 
-There's a theme in those three I didn't plan: reliable delivery of events someone is
-depending on, and the bookkeeping that proves it happened.
-
-**[dispute-triage](https://github.com/falola13/dispute-triage)** · Python, Amazon Bedrock
-The newest one, and the one pointed where I'm going. An LLM classifier for payment
-disputes — and, the actual point, the evaluation harness that decides whether its
-output is trustworthy: 90 hand-written labelled cases, per-class precision and recall
-implemented by hand rather than imported, prompt versions scored against each other,
-and a keyword baseline that runs in CI for free so the harness is exercised on every
-push. The best prompt scores a perfect macro F1, which the README treats as a problem
-rather than a headline — a benchmark everything passes has stopped measuring anything.
-
-### What I'm learning
-
-Moving into AI engineering, and working through the AWS generative AI certification.
-The part I actually care about is evaluation — labelled sets, versioned prompts, and
-regression tests that fail the build when quality drops, because that's what decides
-whether model output is dependable enough to put in front of a user. dispute-triage
-above is that argument made concrete instead of asserted: metrics hand-implemented so
-the judgement calls stay visible, off-format answers counted as wrong rather than
-quietly dropped, and the two failures that shaped the code written up in the repo
-instead of tidied away. In progress, not finished. I'd rather show the work than
-claim the title.
+I develop AI-enabled product features and test the behaviour of model outputs.
+In Dispute Triage, unparseable responses count as misses, while format violations
+are tracked separately. Macro F1 improved from 0.918 to 1.000 on the same
+development set; that result exposes benchmark saturation, not proven generalisation.
+I'm extending my work in evaluation and working through an AWS generative AI
+certification.
 
 ### Elsewhere
 
-Portfolio · [falola.is-a.dev](https://falola.is-a.dev)
-LinkedIn · [falola-olufemi](https://www.linkedin.com/in/falola-olufemi)
-Email · femi.deji0@gmail.com
-
+- [Portfolio](https://falola.is-a.dev)
+- [Download a tailored CV](https://falola.is-a.dev/resume) — frontend, full-stack or applied AI
+- [LinkedIn](https://www.linkedin.com/in/falola-olufemi)
+- Email: femi.deji0@gmail.com
